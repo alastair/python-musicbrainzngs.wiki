@@ -6,4 +6,4 @@
 * Create a tag (`git tag -a v0.4 -m '0.4'`)
 * Upload to pypi (`python setup.py sdist upload`)
 * Push to github (`git push --tags`)
-* Update documentation on rtd
+* Enable the new tag on RTD (admin->versions), latest is updated automatically
