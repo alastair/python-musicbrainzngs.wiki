@@ -6,4 +6,4 @@
 * Create a tag (`git tag -a v0.4 -m '0.4'`)
 * Upload to pypi (`python setup.py sdist upload`)
 * Push to github (`git push --tags`)
-* Enable the new tag on RTD (admin->versions), latest is updated automatically
+* Enable the new tag on RTD ([admin->versions](https://readthedocs.org/dashboard/python-musicbrainzngs/versions/)), latest is updated automatically
