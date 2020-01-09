@@ -5,7 +5,9 @@
 * Change version number
 * Create a commit for the version. Message 'Release version 0.x)
 * Create a tag (`git tag -a v0.4 -m '0.4'`)
-* Upload to pypi (`python setup.py sdist upload`)
+* Build (`python setup.py sdist bdist_wheel --universal`)
+* Upload to testpypi if wanted (`twine upload --repository-url https://test.pypi.org/legacy/ dist/*`)
+* Upload to pypi (`twine upload dist/*`)
 * Push to github (`git push --tags`)
 * Prepare for next version (version number 0.xdev, add stub to CHANGES)
 * Enable the new tag on RTD ([admin->versions](https://readthedocs.org/dashboard/python-musicbrainzngs/versions/)), latest is updated automatically
