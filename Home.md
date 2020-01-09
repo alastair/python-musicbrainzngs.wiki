@@ -1,5 +1,5 @@
 ## Making a release
-* Run tests on python2 and python3 (`python setup.py test`)
+* Run tests on python2 and python3 (use `tox`, which runs `pytest` for each supported version of python)
     * https://travis-ci.org/JonnyJD/python-musicbrainzngs
 * Make sure CHANGES is up to date (group items by new features, removed things, bug fixes. Within each group order by importance or date (oldest at top)).
 * Change version number
